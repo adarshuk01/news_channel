@@ -48,7 +48,7 @@ const OUT_W = 520;
 //   "bottom" = below the poster (default)
 //   "top"    = above the poster
 //   "none"   = NO ad video, poster only
-const DEFAULT_AD_POSITION = "bottom";
+const DEFAULT_AD_POSITION = "none";
 const VALID_AD_POSITIONS  = ["top", "bottom", "none"];
 
 // ─────────────────────────────────────────────────────────────
